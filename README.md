@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Yulier 👋
 
-<!--
-**yulier-jimenez/yulier-jimenez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an educator and researcher transitioning into Python and data science.  
+I'm passionate about learning, teaching, and using technology to solve real problems.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Building my Python skills focused on data analysis and data science
+- Developing small projects to practice and grow
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 What I'm learning
+- Python (pandas, numpy, matplotlib)
+- Data cleaning and analysis
+- Git & GitHub
+
+## 💼 What I offer
+- Online tutoring (research, writing, academic subjects)
+- Freelance research and content writing
+- AI training tasks and data annotation
+
+## 🌍 Languages
+- Spanish 🇨🇺 (native)
+- English 🇺🇸 (professional working proficiency)
+
+## 📫 How to reach me
+- Email: yjimenezs2485@gmail.com
+
+---
+*Always learning. Always building.*
